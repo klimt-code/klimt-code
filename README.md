@@ -90,7 +90,7 @@ Built with AI-DLC. Covers purchase orders, forecasts, supply plans, contracts, d
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-klimt--code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/klimt-code)
-[![Email](https://img.shields.io/badge/Email-your--email@example.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+[![Email](https://img.shields.io/badge/klimtcode430@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:/klimtcode430@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E97,50:7F5AF0,100:0D0221&height=100&section=footer" alt="footer" />
 
